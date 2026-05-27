@@ -1,7 +1,3 @@
-Да, на основе твоих ответов можно собрать финальную версию. Ниже — **основная финская версия договора / public offer** для **APU Accounting Bot**.
-
----
-
 # Julkinen tarjous APU Accounting Bot -chat-botin käyttöön
 
 **Palveluntarjoaja:** APU Accounting ProfitUp Oy
