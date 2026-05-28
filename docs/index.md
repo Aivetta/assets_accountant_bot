@@ -86,7 +86,7 @@ Palveluntarjoaja julkaisee tämän julkisen tarjouksen, jäljempänä — **“T
 
 5.3. Maksun jälkeen Käyttäjä saa pääsyn Palveluun 30 päivän ajaksi tai enintään 100 kysymykseen sen mukaan, kumpi täyttyy ensin.
 
-5.4. Palvelun hinta on 29 euroa, ellei maksun yhteydessä toisin ilmoiteta.
+5.4. Palvelun hinta on 19.99 euroa, ellei maksun yhteydessä toisin ilmoiteta.
 
 5.5. Hinta, maksutapa, käyttöaika ja kysymysten määrä ilmoitetaan Käyttäjälle ennen maksua.
 
